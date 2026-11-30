@@ -39,6 +39,8 @@ SAE15-GroupeD1/
 | Pandas | Lecture, nettoyage et agrégation des données | Obligatoire |
 | Matplotlib | Création des graphiques | Obligatoire |
 | pathlib | Gestion des chemins de fichiers | Inclus dans Python |
+| folium | Création de la cartes interactives et visualisation géographique des installations radioélectriques | Obligatoire |
+
 
 
 
